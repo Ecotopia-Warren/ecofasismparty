@@ -103,7 +103,7 @@ STATIONS = [
          sub="Shooting range: foam darts at official portraits.",
          steps=[f"Stand behind the line, <b>{DIST} metres</b>. <b>{DARTS} foam darts</b> from the official, one round, then rejoin the queue.",
                 f"Hit an enemy of the green state: bull <b>{B}</b>, ring <b>{R_}</b>, anywhere on the portrait <b>{P_}</b> CC.",
-                f"<b>DO NOT SHOOT</b> the official portraits: Governor &minus;{PV}, Guardian &minus;{PG} CC off this round."],
+                f"<b>DO NOT SHOOT</b> the official portraits: Governor &minus;{PV}, Leader &minus;{PG} CC off this round."],
          reward=f"Every <b>100 CC</b> in a round = <b>1 stamp</b>, max {CAP} per round. A bad round never costs credits you already have. "
                 "<i>Proposal: scoring still open (#14).</i>",
          cards="None. " + GATE,
@@ -194,7 +194,7 @@ STATIONS = [
          sub="Intercom announcements: when R.E.I.G.N. speaks, listen.",
          steps=["When the speakers chime, stop and listen.",
                 "Do what the voice asks, cheerfully, right away.",
-                "Laughing at an announcement may be noticed. The Guardian forgives most of it."],
+                "Laughing at an announcement may be noticed. R.E.I.G.N. forgives most of it."],
          reward="No credits for listening.",
          cards="<b>M25</b> Announcement duty: posted by the speakers during an announcement. " + GATE,
          safety="An announcement never overrides your own yes or no.",

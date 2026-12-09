@@ -15,7 +15,7 @@ sys.path.insert(0, PV2)
 import make_passport_options as M  # noqa: E402  (ministry icons, same as passport page 5)
 
 W, H, GAP, COLS, ROWS = 64, 70, 0, 3, 4  # mm: 12 cards butted on ONE A4 (guillotine)
-STAG_FOOT = "Ring 1 sits beside the stag."
+STAG_FOOT = "Ring 1 sits at the end cap."
 LEAVE = "Leave this card in the data centre."
 
 # (label, riddle lines, footer)
@@ -58,14 +58,14 @@ CARDS = [
      ["Before the captive is corrected in the Kinderkamer, they must confess, loudly, to the right citizens.",
       "Whose citizens receive the confession, and glow?"], ""),
     ("MINISTRY CAPSULE &middot; RING ORDER",
-     ["Begin beside\u00a0the\u00a0stag.", "Read away from\u00a0it."], "STAG"),
+     ["Ring one sits at the\u00a0end\u00a0cap.", "Read away from\u00a0it."], "STAG"),
 ]
 
 
 def card(label, lines, foot):
     stag = foot == "STAG"
     body = "".join(f"<p>{html.escape(x)}</p>" for x in lines)
-    icon = f'<svg class="bigstag" viewBox="60 64 80 80">{M.ICONS["VIGILANCE"]}</svg>' if stag else ""
+    icon = ""
     f = "" if stag or not foot else f'<div class="sub">{html.escape(foot)}</div>'
     return (f'<div class="card"><div class="hd"><div class="org">R.E.I.G.N. &middot; DATA CENTRE</div>'
             f'<div class="lab">{label.split(" &middot; ")[0]}</div><div class="ring">{label.split(" &middot; ")[1]}</div></div>'

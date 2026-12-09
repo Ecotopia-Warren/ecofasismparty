@@ -96,3 +96,14 @@ Collected 2026-11-26 (party: Sat 28 Nov). "Known so far" = what CANON.md or the 
 
 34. **Edge-to-edge passports:** the Brother HL-2150N can't print the last ~4 mm at the edges, so the outer frame lines may get clipped. OK, or bring back a small margin?
 35. **Quest cards:** keep standard playing-card size (63×88 mm), or enlarge to fill the A4 (~70×99 mm)?
+
+## Customs (moved from the crew guide on 2026-11-28; the printed guide now states the working rule as fact)
+
+36. **Staffing:** CANON says #33 Jack, #34 Erik; the committee doc says Inge & Lexi (CANON has them on #25). The plan needs about 8–10 crew.
+37. **Do guests know their ministry?** If not, the greeter uses `passport_v2/out/name_index.pdf`.
+38. **Stamps:** printed rule = card sealed with the citizen's own ministry, p. 2 ENTRY = ministry seal, desk VERDICT = APPROVED, walk-ins INTERROGATION ANSWERED + VERDICT FURTHER OBLIGATIONS. Confirm, and confirm which station stamps were actually printed.
+39. **Cards:** 1 per citizen at the door? RB cards in the bundles (CANON: about 10 quests seed the resistance)? How many hackers / smugglers?
+40. **Walk-ins + the 20 unplaced:** printed rule = smallest ministry first, walk-in debt 200–300 CC. Reissued cards: cross out old numbers, give to a citizen of the seal's ministry. OK?
+41. **Out-of-character signal** (hand flat on head + "Out of game") needs crew-wide sign-off (#25). Ribbons at the gate (only I37 uses them)? Gathering point #30 beside the bar: owner?
+42. **Stepping out / lost passport:** keep credits (#23)? Scoreboard: who updates it, how often? Safety + Medical names and phones.
+43. **Hand-in checks** (new, printed): own reg. no. must match the passport, second reg. no. must be on the list of the ministry on the card back, one-sentence "how did you do it". Too strict for a party? Resistance cards accept any other number.

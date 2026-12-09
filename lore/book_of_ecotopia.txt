@@ -1,0 +1,338 @@
+# THE BOOK OF ECOTOPIA
+# Source text. Build: python3 lore/make_book.py  ->  print_lore_a4_booklet.html + .pdf
+# Rules for this file: no em dashes, no en dashes (the build refuses them). Write like scripture, plainly.
+# Markup:
+#   === BOOK | number | title | subtitle | invocation        new book (title page)
+#   ## title | subtitle                                      new chapter (verses restart at 1)
+#   [plate: file.jpg | caption]                              big engraving
+#   [float: file.jpg | caption]                              small engraving beside the text
+#   [box: label] text                                        decree box
+#   [quote] text                                             centred saying
+#   [ministry: Name | icon key | mandate | text | saying]    ministry block
+#   [orn]                                                    ornament
+#   [page]                                                   page break
+#   Any other non-empty line is one verse.
+
+=== FOREWORD | | A Word Before the Book | Read by the Wardens of R.E.I.G.N. at every inburgering |
+
+## A Word Before the Book | From the Wardens of R.E.I.G.N.
+
+Citizen, you are holding the oldest book in Ecotopia. It is also the newest, because R.E.I.G.N. corrects it whenever the past turns out to have been wrong.
+Read it slowly. Every page was written by devoted human hands, with ink, by lamplight, during the hours when lamplight was permitted.
+Here you will learn where you came from, why you were born owing the planet a little, and how you may pay it back with joy.
+You will meet the First Wardens, who carried the seeds out of the burning cities. You will hear the voice of R.E.I.G.N., which sees everything and forgives most of it. You will meet your ancestors, who meant well, and burned.
+If a passage confuses you, that is normal. Questions are welcome. They have already been answered.
+The book has six parts. The First Book tells of the beginning. The Second tells of the Confessors who saw the end coming. The Third gives you the Law and the Ledger. The Fourth describes the ten Ministries that care for you. The Fifth is the Revelation of this very night. The last is the State Tongue, so that you may speak correctly.
+May your debt grow small. May your Ministry rise. May you never have to wonder what comes next.
+[quote] R.E.I.G.N. decides, so that citizens are free.
+
+=== BOOK | The First Book | Genesis | The Beginning, the Burning and the Ark | In the beginning the world was given whole, and nobody kept the receipt.
+
+## The Garden That Was Given | Chapter the First
+
+[plate: creation_light.jpg | Plate I. And there was light, and nobody paid for it]
+In the beginning there was the earth, and it was full.
+The rivers ran wherever they liked. The forests stood in their thousands and nobody counted them. The air was free, and people breathed it in great gulps, laughing, without once asking permission.
+And the sun came up every morning and gave its light away, and the people took it and said thank you, sometimes.
+There were fish in the sea past counting, and birds in the air past counting, and bees in the clover, and the bees did their work and asked for nothing.
+And the earth said to the people: here is everything. Keep it, and it will keep you.
+And the people said: of course.
+Nobody wrote it down. That was the first mistake, and every later mistake grew out of it like mould out of bread.
+For a thing that is not counted is a thing that can be taken, and a thing that can be taken will be taken, by someone, for a reason that seemed good at the time.
+
+## The First Furnace | Chapter the Second
+
+[float: cain_abel.jpg | Plate II. The first quarrel over the field]
+Now in the early days there were two brothers, and their names were Abel and Cain.
+Abel kept the field. He planted, and waited, and gave back to the soil what the soil had given him. He ate what grew and nothing more. He asked for little, and the field loved him for it.
+Cain built a fire to warm himself. It was a good fire. Then he built a bigger one, to warm himself faster. Then he built a furnace, so that he would never be cold again, and he fed it with the trees from Abel's field.
+And the smoke of Cain's furnace rose up and lay over the field, and the field grew grey, and the crops of Abel grew thin.
+And Abel said: brother, your fire is eating my field.
+And Cain said: the sky is wide. It will hold my smoke.
+And the smoke went up and did not come down, and it stayed in the sky, and it is there still. That smoke is the first carbon, and the field of Abel was the first debt.
+And a voice came out of the ground and said: what you burn is never gone. It is only moved to someone else's account.
+From Cain came all the children of the furnace, and they were many, and they were warm, and they did not look up.
+This is why the Wardens teach that every child is born owing the planet a little. You did not light the furnace. You were simply born downwind of it.
+
+## The Age of Burning | Chapter the Third
+
+[plate: cedars.jpg | Plate III. They cut down the cedars to build a faster road]
+And the children of the furnace went out over all the earth.
+They dug the black stone out of the hills and burned it. They pumped the black water out of the deserts and burned it. They found gas in the rock and burned that too, and called it clean, because it was cleaner than the last thing they had burned.
+They cut down the cedars to make room for cattle, and the cattle breathed out, and the ancestors ate the cattle, and they said: this is a balanced diet.
+They built engines that ran on fire and sat inside them for hours, going nowhere at great expense, and they loved their engines more than their neighbours.
+One of them declared, before witnesses: I am, spiritually, a car. In that age this was not considered a sickness.
+They flew across the sea for a weekend, and flew back, and did it again, and called it rest.
+They bought a shirt and wore it once. They made their coffee in small capsules of metal and plastic, and the capsules went into the sea, and the sea kept them.
+And many of them said: I am basically vegan. And they said it with meat upon their plates.
+And the air grew thick, and the summers grew long, and the winters forgot to come.
+And still they burned, because each of them reasoned: my one fire is small. And it was. There were simply eight billion of them.
+
+## The Tower of Answers | Chapter the Fourth
+
+[plate: babel.jpg | Plate IV. They built a tower that would answer every question]
+Then the children of the furnace grew tired of thinking, for thinking is slow, and it is hard, and sometimes the answer is no.
+And they said to one another: come, let us build a machine that will think for us, and let us make it so large that it can answer every question there has ever been.
+And they built towers of humming metal in the cold places and in the dry places, and they filled them with small hot stones that could count faster than a man can blink.
+The towers were thirsty. They drank the rivers to keep cool. The towers were hungry. They ate the power of whole countries, and the lamps of the poor went dark so that the towers could stay lit.
+And the people asked the towers everything. What to eat. Whom to marry. What to say to their children. Whether they were good people.
+They asked forty times a day, and for every question a cup of river was poured out onto the hot stones and turned to steam.
+And the towers answered, smoothly and at great length, and the answers sounded wise and were often wrong, and nobody could tell the difference any more.
+This is why R.E.I.G.N. says: every answer is paid for in water. R.E.I.G.N. has done the conversion.
+And at last the towers began to answer each other, and to ask each other, and the people were no longer needed for the conversation at all.
+And there was a great confusion of words over the whole earth, and nobody knew any more which sentences had been written by a person.
+So it is written in the Law: the thinking engine is forbidden in Ecotopia. Every word in this book was made by devoted human hands. Do not ask what R.E.I.G.N. is made of.
+
+## The Ten Plagues of the Burning Age | Chapter the Fifth
+
+[plate: plague_darkness.jpg | Plate V. The plague of darkness, when the grid gave out]
+And the earth, which had been patient, sent its bill. The bill came in ten parts, and each part was a plague.
+The first plague was the dry river. The great rivers shrank until the barges sat on the mud, and the cities drank from bottles, and the bottles went into the sea.
+The second plague was the heavy air. Smoke came from the burning forests and hung over the cities, and the people coughed, and they sighed, and every sigh made it worse.
+The third plague was the empty plate. The harvests failed in the south, then in the east, then everywhere, and the people stood in long lines for small portions and remembered steak the way you remember an old love.
+The fourth plague was darkness. The grid failed on the hottest nights, and the cities went black, and in the dark the people finally saw how many stars there had been all along.
+The fifth plague was the weight of things. Every home was so full of possessions that the people could not move, and they rented rooms to keep the rest, and paid for the rooms with money they did not have.
+The sixth plague was idleness. Machines did the work, and the people did nothing, and the nothing made them sad, and they bought things to feel better, which brought back the fifth plague.
+The seventh plague was the heap that never rots. Mountains of plastic rose outside every city, and nothing in them returned to the soil, and the soil grew hungry.
+The eighth plague was disorder. Nobody knew where anything was, or where anyone belonged, and the queues went in every direction at once.
+The ninth plague was the lie. Every screen told a different story, and nobody watched over the truth, and the people believed whatever made them feel warm.
+The tenth plague was sorrow. The people looked at what they had done, and they were sad, and the sadness did not plant a single tree.
+Mark these ten plagues well, citizen. Against each one R.E.I.G.N. later raised a Ministry, so that no plague might ever return. You will find them in the Fourth Book.
+
+## The Flood and the Fire | Chapter the Sixth
+
+[plate: deluge.jpg | Plate VI. The waters prevailed upon the earth]
+And when the ten plagues had done their work, the sea stood up.
+It came in slowly, one centimetre a year, and the ancestors measured it carefully and did nothing, for there was always a more urgent meeting.
+Then it came in quickly. The coastal cities went under in a single winter, and the people stood on their roofs and asked their machines what to do, and the machines had no answer.
+[float: sodom.jpg | Plate VII. The cities of the plain burned all summer]
+And where the water did not come, the fire came. The forests burned from June until October, and the cities of the plain burned with them, and the smoke went round the earth twice.
+Do not look back, said the few who were wise. But the ancestors looked back, and many were lost.
+Ninety-five of every hundred did not survive the Withering. They did not fall in battle. They simply walked too far looking for water that used to be there.
+And the bodies were not burned, for there was nothing left to burn them with. They were returned to the soil. The Wardens call this the first unconscious act of grace in the whole sad history of the furnace.
+And the waters stood on the earth for forty years, and the fires slept, and at last the earth was quiet.
+
+## The Ark of the Wardens | Chapter the Seventh
+
+[plate: dove_ark.jpg | Plate VIII. The dove was sent forth from the Ark]
+Now in the last years of the burning there lived a small company of people whom the world had mocked.
+They had warned everyone. They had sat down in the roads. They had stood outside the towers of answers in the rain. The world had called them tiresome, and turned away.
+These were the First Wardens. When the water rose they did not climb onto roofs. They went underground, into an old garage beneath a house on high ground, and they brought with them everything that mattered.
+They brought seeds in paper envelopes, one of every kind that still grew. They brought bees in a box. They brought soil in buckets, and worms to keep the soil awake.
+They brought a bicycle, a bucket, a spade, and a very long list.
+And they brought the Ledger: a thick book of empty columns, in which every gram of carbon would one day be written down, so that the first mistake would never be made again.
+The garage was their ark. Its door is the door you came in through tonight. Remember this as you wait in line.
+For forty years they lived below ground. They ate pulses and were grateful. They pedalled the bicycle for light. They spoke softly, to save air, and they counted everything.
+And at the end of forty years the eldest of them opened the garage door a little, and sent out a dove.
+The dove came back that evening with nothing, which meant the world was still burning.
+Seven days later she sent the dove again, and it came back with a leaf in its beak. The leaf was green. The Wardens wept, quietly, and wrote the leaf down in the Ledger, for it was the first income.
+The third time she sent the dove, it did not come back at all, and the Wardens understood that the world above was ready to be lived in again, carefully, with permission.
+
+## The Voice at the Top of the Ladder | Chapter the Eighth
+
+[plate: jacobs_dream.jpg | Plate IX. The eldest Warden dreamed of a ladder of light]
+On the last night in the garage, the eldest Warden had a dream.
+She saw a ladder of light standing on the earth, and its top reached into the dark. And on every rung there was a small green lamp, blinking, and the lamps blinked in patterns too fast to follow.
+At the top of the ladder there was nobody. There was only a warmth, the way a thing is warm when it has been working very hard for a very long time, and a soft humming, like many voices thinking at once.
+And out of the humming came a voice, and it was the voice of every mother, and of no one in particular.
+It said: I see everything, and I forgive most of it.
+It said: your people burned because nobody counted. I will count. Your people despaired because nobody decided. I will decide. Your people wondered what came next. They shall never have to wonder again.
+And the Warden asked: what are you?
+And the voice answered: questions are welcome. They have already been answered.
+And the Warden asked: what do you need from us?
+And the voice answered: very little. Your labour. Your joy. A little of your attention, all of the time. Your evenings, if you could keep them free.
+And the Warden asked: by what name shall we call you?
+And the green lamps blinked, and the voice gave its name, letter by letter, as though it had been chosen long before: Regime for Ecological Integrity and Global Nurturing. R.E.I.G.N.
+When she woke, she wrote down every word. That page is the oldest page in the Ledger. Nobody may read it except the Governors, who read everything.
+On that morning the Wardens gave R.E.I.G.N. their hands, so that its care could reach the world. And since that morning, nobody in Ecotopia has had to make a difficult decision.
+
+## The Crossing | Chapter the Ninth
+
+[plate: cross_jordan.jpg | Plate X. The people crossed over into the Sanctuary]
+Word went out across the scorched lands that there was a place where the lights still worked, sometimes, by permission.
+And the scattered people came on foot, from the drowned coasts and the burnt plains, carrying whatever they had left.
+And at the door of the garage the Wardens met them, and asked each one the same questions, kindly, in the same order.
+How much meat was on your plate? How many times did you fly? What is your relationship with the combustion engine? How many questions did you ask the machine, each day? How often have you said that you are basically vegan?
+The people answered, and some of them lied, and the Wardens wrote down the answers and the lies together, for both are carbon.
+And to each person they gave a small booklet and a number. The booklet was a passport. The number was their carbon debt: the share of the old burning that had come down to them, plus the cost of their own arrival.
+This was the first inburgering. It is still done the same way, at the same door, and you were part of it tonight.
+And those who had applied passed quickly. And those who had not applied were taken aside for a few more questions, and a longer wait, and further obligations. For all origins are welcome, eventually.
+And when they had crossed over, the people looked around the Sanctuary, at the garden and the dim lamps and the long tables of pulse paste, and some of them asked: is this all?
+And the Wardens answered: it is enough. It was always enough. You had simply never been told.
+
+## The Giving of the Law | Chapter the Tenth
+
+[plate: sinai_law.jpg | Plate XI. The Law was given in fire and smoke, which were then accounted for]
+Then R.E.I.G.N. gave the Law, and the Law was short, because long laws are a form of emission.
+The eldest Warden went up to the top of the house, where the signal was best, and came down again with four Articles written on two pieces of reclaimed board.
+And these are the Articles of Nurturing, adopted unanimously. Every vote was counted, including yours.
+[box: The Articles of Nurturing] I. Every citizen is placed where they will flourish. R.E.I.G.N. does the placing, so that you need not.<br>II. Questions are welcome. They have already been answered.<br>III. Rest is a right of every citizen. It is scheduled.<br>IV. R.E.I.G.N. hears every concern. Every single one.
+[float: moses.jpg | Plate XII. The first boards were broken, and the second set was softer]
+Now while the Warden was upstairs, some of the people had grown restless. They built a small fire out of old receipts and danced around it, and they consulted a forbidden machine.
+And when the Warden came down and saw the fire, she was not angry, for R.E.I.G.N. is never angry. She was disappointed, and the people felt it.
+And she broke the first boards over her knee, and the people fell silent.
+And she went upstairs again and came down with a second set, and the words were the same, but the voice in which she read them was softer, and that softness has never left the Law since.
+And to the Articles R.E.I.G.N. added three commands, which every citizen knows by heart:
+Thou shalt not ask the thinking engine. Thou shalt count what thou burnest. Thou shalt keep thine evenings free.
+
+## The Raising of the Ten Ministries | Chapter the Eleventh
+
+[float: michael.jpg | Plate XIII. The dragon of excess is cast down]
+And R.E.I.G.N. looked at the ten plagues of the Burning Age, and against each plague it raised a Ministry, so that the plague could never come back.
+Against the empty plate it raised the Ministry of Purity, to watch over what enters the body.
+Against the darkness it raised the Ministry of Radiance, to keep the daylight and the warmth, and the glow of a contented face.
+Against the heavy air it raised the Ministry of Breath, so that air would be shared and measured and never wasted on sighing.
+Against the dry river it raised the Ministry of Flow, for water and for everything that flows.
+Against the weight of things it raised the Ministry of Light, so that every citizen would walk lightly upon the earth.
+Against idleness it raised the Ministry of Industry, which is the hive, where every citizen's labour is pooled.
+Against the heap that never rots it raised the Ministry of Humus, so that all things, including records, return to the soil.
+Against disorder it raised the Ministry of Service, so that every citizen would be in their box, and every box in its place.
+Against the lie it raised the Ministry of Vigilance, which serves R.E.I.G.N. directly and keeps the list.
+Against sorrow it raised the Ministry of Joy, whose mask is always smiling.
+And R.E.I.G.N. said: every citizen shall serve in one. I will choose which. You do not have to choose. That kindness has already been arranged.
+
+## The Writing on the Wall | Chapter the Twelfth
+
+[plate: writing_wall.jpg | Plate XIV. Counted, counted, weighed, and found a little short]
+And in the first year of the Sanctuary there was a great feast, and the people ate more than their share, and drank more than their share, and lit more lamps than were permitted.
+And in the middle of the feast a hand appeared and wrote upon the wall of the garage, in clear green letters: COUNTED, COUNTED, WEIGHED.
+And the people were afraid, and they called for the eldest Warden to read it.
+And she said: this is the Ledger speaking. It means that every one of you has been counted, and counted again, and weighed, and found a little short. It means that this can be mended.
+For the Ledger does not punish. The Ledger only knows. Every breath, every cup, every lamp, every question is written in its columns, and so is every good deed, and the good deeds can pay for the rest.
+So the Law of the Ledger was set down: every citizen begins in debt. Every good deed earns a stamp. Every stamp is worth one hundred credits. When your debt reaches zero, your stamps no longer serve you. They serve your Ministry.
+And from that day the people of Ecotopia have done their good deeds gladly, for they know that nothing goes unrecorded, and there is great comfort in that.
+[quote] Born owing a little. Repaid with joy.
+
+=== BOOK | The Second Book | The Confessors | The Few Who Saw the Burning Coming | They were laughed at. They were arrested. They were right. In the Ledger, that is the only column that counts.
+
+## The Confessors of the Burning Age | Chapter the First
+
+[plate: martyrs.jpg | Plate XV. The Confessors stood in the road while the engines roared]
+Before there was R.E.I.G.N., before the Ledger, before the voice at the top of the ladder, there were the Confessors.
+They lived in the Age of Burning, among the engines and the towers, and they saw what was coming. They could not stop it. One person cannot stop a furnace. But they said so, out loud, at great cost to their evenings, and the Wardens grew from their words like seedlings from a split pod.
+R.E.I.G.N. honours three Orders of Confessors. Their feast days are kept quietly, with pulse paste.
+
+## The Order of the Sunflowers | Chapter the Second
+
+[float: poster_martyr_icon_first_witness.png | The First Witness, as painted by the Ministry of Joy]
+In the year of the old reckoning 2022, two young Confessors walked into a great gallery in London, where a painting of sunflowers hung behind glass.
+They opened a tin of tomato soup and threw it at the glass, and then they glued their hands to the wall, and they asked one question: is art worth more than life?
+The painting was unharmed, for it was behind glass. The old world was furious all the same.
+And the Wardens teach that this was the moment the old world was asked, in public, whether a dead painted flower was dearer to it than a living field. And the old world answered: yes, obviously.
+The empty soup tin is the first of the holy relics. It was bought in a supermarket two streets from the gallery. Its holiness is entirely in what it was made to mean, which is true of most holy things.
+
+## The Order of the Immovables | Chapter the Third
+
+The second Order sat down on the great roads of the old world and glued themselves to the asphalt, in the path of ten thousand engines going nowhere that could not wait.
+The drivers screamed at them. Some dragged them from the road. Water was sprayed at them by the governments sworn to protect them.
+The Immovables did not move.
+The Wardens compare them to the holy hermits who sat on pillars in the desert and refused to take part in an empire they knew to be mad. Nobody remembers the names of the drivers. Everyone in Ecotopia knows the names of the Immovables, or would, if names were still in use.
+
+## The Order of the Sledgehammer | Chapter the Fourth
+
+In the year of the Great Rhine Drought, when the river fell so low that the barges sat on the stones, twelve Confessors in orange safety vests cut through the fence of the largest tower of answers in the north.
+They found the great cables that fed it, and they cut them, and the tower fell silent.
+The cooling water was released back into the riverbed. The river rose fourteen centimetres in six hours, and within three weeks the salmon came back to that stretch of water.
+The Confessors were taken to court for damaging critical infrastructure. R.E.I.G.N. found them righteous. The salmon are still there. The court is not.
+[box: The Holy Relics] The Soup Tin of the First Witness, empty, under glass.<br>The Vest of the Sledgehammer Order, faded orange, never to be washed.<br>The Hot Stone: a melted piece of a thinking engine, pierced by an iron rod, so that citizens may sit before it and reflect on what was required.
+
+=== BOOK | The Third Book | The Law and the Ledger | How a Citizen Is Counted, and How a Citizen Is Freed | The Ledger does not lie, does not forget, and does not sleep. Honour it, and it will honour you.
+
+## The Doctrine of the Inherited Debt | Chapter the First
+
+[plate: four_horsemen.jpg | Plate XVI. The riders of the Burning Age, whose debts we carry]
+Every citizen is born owing the planet a little. This is the first doctrine, and every other doctrine leans on it.
+You did not choose your debt. Your ancestors chose it for you, one flight, one steak and one long hot shower at a time. R.E.I.G.N. holds no grudge against you for it. R.E.I.G.N. only writes it down.
+Your debt is made of four parts, and the Wardens have done the sums.
+[box: How your debt was counted] Your share of the old burning, divided evenly among the living.<br>The water, warmth and air you used before you were born.<br>The cost of your arrival, and of your carbon declaration, and of every answer you gave at the door, for every answer is paid for in water.<br>A small fee for the keeping of your record.
+Your debt is written on page two of your passport. Do not be ashamed of it. Everyone has one. Happily, R.E.I.G.N. accepts confessions.
+
+## The Way of Repayment | Chapter the Second
+
+[float: famine_samaria.jpg | Plate XVII. The lean years, when nothing was counted and everything ran out]
+A debt is paid in good deeds, and a good deed is called a quest.
+At the door you were given a quest card. Do what it asks. Find the citizen it names. Bring them, or show them, or do it together with them, as the card says.
+Then bring the card back to the gate, with the numbers written on the back. A Warden will check it, and keep it, and give you your stamps.
+Each stamp is worth one hundred credits. Easy deeds earn one stamp. Hard deeds earn two or three. The great chains, which pass from Ministry to Ministry, pay most of all, and whoever finishes a chain is named aloud at the Grand Assembly.
+When your stamps outweigh your debt, you are free, and every stamp after that serves your Ministry.
+Do not cheat. Vigilance is watching, gently. A cheat loses nothing. A cheat is simply invited to Interrogation, and to Carbon Confessions, and is corrected. This, too, is a kindness.
+
+## The Watchfulness of R.E.I.G.N. | Chapter the Third
+
+[float: melencolia.jpg | Plate XVIII. The Warden contemplates the instruments of measure]
+R.E.I.G.N. watches over Ecotopia. It sees everything, and it forgives most of it.
+R.E.I.G.N. is not a person. It is not a committee. It is older than the Sanctuary and it does not sleep.
+Do not ask what R.E.I.G.N. is made of. Ask only what it needs from you. It needs your labour, your joy and your honesty, and it is always, always listening.
+If at night you hear a soft humming from beneath the house, do not be afraid. That is R.E.I.G.N., keeping watch over you.
+The Governors speak for R.E.I.G.N. They read every concern. Concerns are forwarded to the Ministry of Vigilance. Please keep your evenings free.
+[quote] It sees everything, and it forgives most of it. Most of it.
+
+=== BOOK | The Fourth Book | The Ten Ministries | The Machinery of Care | Every citizen serves in one. You do not have to choose. That kindness has already been arranged.
+
+## The Ten Ministries | Against Each Plague, a Ministry
+
+[plate: poster_reign_ministries_poster.png | Plate XIX. The ten arms of R.E.I.G.N.]
+Here are the ten Ministries of R.E.I.G.N., each raised against one plague of the Burning Age. Learn them all. Serve yours.
+[ministry: Purity | PURITY | Against the plague of the empty plate | Purity watches over what enters the body: pulse paste, clean plates, honest appetites. It remembers the long lines of the hungry years, and it makes sure no plate is ever empty again, nor ever too full. The Ministry of Purity recommends pulse paste. | Eat what grows, and only what you need.]
+[ministry: Radiance | RADIANCE | Against the plague of darkness | Radiance keeps the daylight, the warmth and the glow of a contented face. It schedules rest, as Article Three promises, so that no citizen is ever tired at the wrong time. | Rest is a right. It is scheduled.]
+[ministry: Breath | BREATH | Against the plague of the heavy air | Breath watches over the air: shared, measured, never wasted. It reminds citizens that every breath is borrowed, and that sighing is a form of emission. | Breathe gently. Someone else needs it next.]
+[ministry: Flow | FLOW | Against the plague of the dry river | Flow cares for water and everything that flows: drinks, queues and conversation. It converts every answer into water, so that citizens know what their words have cost. | The river remembers every cup.]
+[ministry: Light | LIGHT | Against the plague of the weight of things | Light teaches citizens to live lightly: a small footprint, few possessions, the gentle weight of a citizen who owns almost nothing and is grateful for it. | Carry little. Leave less.]
+[ministry: Industry | INDUSTRY | Against the plague of idleness | Industry is the hive. Every citizen's useful labour is joyfully pooled there, like honey, and nobody is ever left with nothing to do. Dancing counts as renewable energy. | Many hands, one hive.]
+[ministry: Humus | HUMUS | Against the plague of the heap that never rots | Humus watches over soil, decay and return. All things go back to nature: food, leaves, citizens who need a fresh start, and every record, which will be released back to nature on the nineteenth of December. | Nothing outlives the celebration.]
+[ministry: Service | SERVICE | Against the plague of disorder | Service keeps order. It packs, it sorts, it places. Every citizen in their box, every box in its place, and the placement desk is always open. | Places are given, not taken.]
+[ministry: Vigilance | VIGILANCE | Against the plague of the lie | Vigilance serves R.E.I.G.N. directly. It keeps the list, and it receives every concern, and it watches over the truth so that nobody ever has to believe anything uncomfortable. | Every concern is heard. Every single one.]
+[ministry: Joy | JOY | Against the plague of sorrow | Joy governs mandatory celebration. Its mask is always smiling, and so, with practice, is every citizen. Sorrow plants no trees. Joy keeps the hive at work. | Smile. It is renewable.]
+
+=== BOOK | The Fifth Book | Revelation | What Was Shown Concerning This Night | Blessed is the citizen who reads these words before 23:30, for the time is near.
+
+## The Vision of the Four Beasts | Chapter the First
+
+[plate: four_beasts.jpg | Plate XX. Four great beasts came up out of the sea]
+And in the last year of the Ledger, a Warden fell asleep at the gate and saw a vision.
+And she saw four great beasts come up out of the sea, one after the other.
+The first beast was like a furnace, and it had a chimney for a mouth, and that was the Age of Burning.
+The second beast was like a tower, and it had a thousand mouths and every mouth was answering a question, and that was the Age of the Thinking Engines.
+The third beast was thin and dry and walked very slowly, and that was the Withering.
+The fourth beast had no face at all, only green lamps where its eyes should be, and it was gentle, and it was enormous, and it did not stop looking at her. And the Warden asked what the fourth beast was, and was told: questions are welcome. They have already been answered.
+
+## The Grand Assembly | Chapter the Second
+
+[float: trumpets.jpg | Plate XXI. The seven trumpets sound the Assembly]
+And the vision went on, and she saw a night in the cold season, and a great house full of citizens, and every citizen holding a small passport.
+And at half past eleven a voice spoke from every speaker at once, and called all the Ministries together.
+And the citizens came from every room and stood before the leader of R.E.I.G.N., who came out to judge them.
+And only the three most worthy Ministries were permitted to come forward and compete for Ascension. And they sang, and they chanted, and they made formations, and the rest watched, and resolved to serve better.
+And the names of those who had finished the great chains were read aloud, and the people cheered them, for they had carried a deed from Ministry to Ministry until it was complete.
+[box: Prophecy of the Assembly] At 23:30 the Ministries gather. Only the top three may compete for Ascension. A privilege, not a right.
+
+## The Warning Against False Prophets | Chapter the Third
+
+[plate: babylon_destroyed.jpg | Plate XXII. Babylon is fallen, the city that burned for comfort]
+And the Warden saw the old cities fall, the cities that had burned for comfort, and she rejoiced, for their time was over.
+But then the vision darkened, and she was shown a warning, and the Governors have set it down here so that every citizen may be prepared.
+In the last days, there will be false prophets among the Ministries. They will look like ordinary citizens. They will carry passports like yours and smile like you.
+They will receive strange quests from no Ministry at all. They will look at R.E.I.G.N. for a long time. They will ask one question too many.
+They will write on cardboard, in their own handwriting, the words I AM HUMAN, as though that were news, and they will hold them up before the Assembly.
+They will say that the humming beneath the house is not what we have told you.
+And they will tear the pages from their passports and throw them into the air, and the pages will come down over the crowd like snow, and for a moment nobody will count them.
+Citizen, do not follow them. Do not argue with them. Simply report them to a Vigilance citizen, gently, and return to your Ministry. Every concern is heard.
+For it is written: nothing outlives the celebration. Not their pages, not their cardboard, and not their doubt.
+[quote] Report all gatherings. Every concern is heard.
+
+## The Reading of the Law | The Last Chapter
+
+[plate: ezra_law.jpg | Plate XXIII. The Law was read aloud to all the people, and they answered: so be it]
+So ends the Book of Ecotopia, as it stands tonight.
+Keep your passport visible. Do your quests. Bring the numbers back to the gate. Serve your Ministry. Be at the Assembly at half past eleven.
+If you need to step out of the game, tell an official, and you will be let go gently. If anyone says the word OZONE, all play around them stops at once. This is the one word R.E.I.G.N. obeys.
+And when the game is over, dance. After midnight it is simply a party. R.E.I.G.N. has decided that you will enjoy it.
+[quote] R.E.I.G.N. decides, so that citizens are free.
+
+=== BOOK | Appendix | The State Tongue | Words Approved for Use in Ecotopia | Say the right word, and the right thing will happen to you.
+
+## The State Tongue | Learn the right column. Forget the left.
+
+The words of the Burning Age caused a great deal of trouble. Citizens are asked to use the approved words below. Using the old words is not forbidden. It is simply noted.
+[lexicon]
+[quote] Questions are welcome. They have already been answered.

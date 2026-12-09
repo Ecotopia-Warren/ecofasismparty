@@ -114,3 +114,13 @@ python3 /home/chris/.gemini/antigravity-cli/brain/30e639ec-6c9f-4bd7-baf7-f201dc
      - `print_lore_bible_a6_booklet.html`
      - `print_game_design_a6_booklet.html`
      - `print_quest_cards_a6_booklet.html`
+
+## 2026-11-28 afternoon (party day)
+
+- **Printed:** 123 quest cards fronts+backs interleaved (job 165), 100 blank passports, customs guide x2 + 3 cheat-card sheets, the ONE bible (job 171, no stag), 44 range targets (job 172), riddle sheet + 68-card riddle bank + crew key (jobs 173-175).
+- **Rewards:** easy quests 1 stamp, chains escalate, FINALE = 5 stamps + finisher named at the Assembly (`passport_v2/quest_rewards.py`, `chains.py`).
+- **Bible:** `lore/book_of_ecotopia.txt` -> `python3 lore/make_book.py` -> `print_lore_a4_booklet.pdf`. Only ONE copy exists. No em dashes, no AI phrasing (build refuses). NO stag/Guardian: R.E.I.G.N. itself is the presence. 14 new Doré plates in `images/bw`.
+- **Targets:** `props/shooting_range/make_targets.py` `build_scenes()` -> `out/targets_10x15_scenes.pdf`: 10 everyday acts x 4 styles (cartoon, engraving, linocut, sketch), crosshair on the mouth, black and white. DO NOT SHOOT = The Leader of R.E.I.G.N. + A Governor.
+- **Riddles:** `props/cryptex/make_riddle_bank.py` (3+ riddles per icon and per digit, blank CAPSULE/RING lines). Ring 1 = end cap (assumption, confirm). Icon capsule codes 2-4 not set yet.
+- **Stamps:** STLs copied to `../3dprints/ecotopia_stamps/` (sizes checked against passport boxes).
+- **Still printed with old wording:** customs cheat cards say "The Guardian noticed" (late line).

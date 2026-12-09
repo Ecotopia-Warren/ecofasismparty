@@ -86,7 +86,11 @@ def main():
     card = re.search(r"<!-- card:start -->(.*?)<!-- card:end -->", md, re.S).group(1)
     card = "# CUSTOMS · WHAT TO SAY\n\n" + card
     out = {
-        "CUSTOMS_CREW_GUIDE": html_doc("Customs crew guide", md2html(md), A4_CSS),
+        # the A4 guide points to the cheat card instead of repeating it (keeps the guide on 2 pages)
+        "CUSTOMS_CREW_GUIDE": html_doc("Customs crew guide", md2html(re.sub(
+            r"<!-- card:start -->.*?<!-- card:end -->",
+            "**The full script (greeter, queue briefing, desk, odd cases, out of character) is on the A5 cheat card. "
+            "One card on every desk, one with the greeter.**", md, flags=re.S)), A4_CSS),
         "CUSTOMS_CHEAT_CARD": html_doc("Customs cheat card", md2html(card), A5_CSS),
     }
     c = md2html(card)

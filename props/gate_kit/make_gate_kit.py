@@ -401,12 +401,12 @@ def range_brief():
 </ol>
 <h2>3 &middot; SCORING (same as the sign)</h2>
 <div class="sc"><div><b>{T.BULL}</b>bull</div><div><b>{T.RING}</b>ring</div><div><b>{T.PORTRAIT}</b>portrait</div>
-<div class="bad"><b>&minus;{pv}</b>Governor</div><div class="bad"><b>&minus;{pg}</b>Guardian</div></div>
+<div class="bad"><b>&minus;{pv}</b>Governor</div><div class="bad"><b>&minus;{pg}</b>Leader</div></div>
 <p class="p">Frame or wall: 0. A dart counts where it hangs or first hit; your call is final. Round total below 0 counts as 0:
 a bad round never takes credits away. <b>Stamps = round total &divide; {T.STAMP_CC}, rounded down, max {T.STAMP_CAP}.</b></p>
 <table class="ex"><tr><td>{T.BULL} + {T.RING} + {T.PORTRAIT} + {T.PORTRAIT} + miss</td><td>= {ex1}</td><td><b>{st(ex1)} stamps</b></td></tr>
 <tr><td>{T.BULL} + {T.BULL} + {T.RING} &minus; {pv} (Governor) + miss</td><td>= {ex2}</td><td><b>{st(ex2)} stamp{"s" if st(ex2) != 1 else ""}</b></td></tr>
-<tr><td>{T.PORTRAIT} &minus; {pg} (Guardian) + 3 misses</td><td>= {ex3} &rarr; 0</td><td><b>{st(ex3)} stamps</b></td></tr></table>
+<tr><td>{T.PORTRAIT} &minus; {pg} (Leader) + 3 misses</td><td>= {ex3} &rarr; 0</td><td><b>{st(ex3)} stamps</b></td></tr></table>
 <div class="safe"><h2>4 &middot; SAFETY STOPS: call &ldquo;HOLD&rdquo; at once if</h2>
 anyone steps past the line or between line and wall &middot; a dart is aimed at a person, face or animal &middot;
 a frame comes loose or glass shows up &middot; a dart is hard, bent or modified (take it out) &middot;
